@@ -105,6 +105,14 @@ class Angie < Formula
     sha256 cellar: :any, x86_64_linux:      "1516134310662c6a0347141f1ba84be2cee840a9a3bb600ace434aa3809e5850"
   end
 
+  bottle do
+    root_url "https://github.com/stychos/homebrew-angie/releases/download/1.12.7"
+    sha256 cellar: :any, arm64_golden_gate: "d729df60fa60c770d877961d2eef18fc1fc565d2cd670ef7e11b86b55563c802"
+    sha256 cellar: :any, arm64_sequoia:     "4c736d83efd774589c498f3a6d3b555f0937d9afe9fd6d2810a2970c925490f4"
+    sha256 cellar: :any, arm64_tahoe:       "2c5e907099127d834bf2e6ce28e79389a8cc0f14fb67cdc173133efa6e175c00"
+    sha256 cellar: :any, x86_64_linux:      "08606de0628411631df0195ce228d95d2605e0f125db5996b6c4dd191816efe1"
+  end
+
   depends_on "openssl@3"
   depends_on "pcre2"
 

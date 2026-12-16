@@ -88,6 +88,14 @@ class AngieFull < Formula
     sha256 cellar: :any, x86_64_linux:      "4ae0d6f1824d16f5daac16088db9ff824e070bf01abe8a72cca1518cdd910963"
   end
 
+  bottle do
+    root_url "https://github.com/stychos/homebrew-angie/releases/download/1.12.7"
+    sha256 cellar: :any, arm64_golden_gate: "b6216d49aa91d5898e00ad801053a79757cd9df0b6630913733995f7b4e17983"
+    sha256 cellar: :any, arm64_sequoia:     "80d33efc4956558f0f246abd7e1996ea68c7cec02fb8caf168a4817fe32f040c"
+    sha256 cellar: :any, arm64_tahoe:       "98367ebbc470ca64b007518827724d1503fedca66906d29cd3ed22ed205d1373"
+    sha256 cellar: :any, x86_64_linux:      "6d50c42b054aeb614e146d9cdfce6c3fb72a4425ad0644719b44dfb4953f556c"
+  end
+
   depends_on "ndk-angie-module" => :build if build.with?("lua-module") || build.with?("set-misc-module")
   # Libraries linked into angie when the matching third-party module is enabled.
   # Kept as data because the option names differ from the formula names.
