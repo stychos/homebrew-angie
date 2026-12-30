@@ -1,8 +1,8 @@
 class AngieFull < Formula
   desc "HTTP(S) server and reverse proxy with all built-in and third-party modules"
   homepage "https://en.angie.software/"
-  url "https://download.en.angie.software/files/angie-1.12.7.tar.gz"
-  sha256 "5c426bda97d206aa98a94a1fae100d4e78f132a9675719226c84651d163f3ea3"
+  url "https://download.en.angie.software/files/angie-1.12.8.tar.gz"
+  sha256 "bc20cd6dcb0c30a72b25e98161bc4d9680a1ddb4db224c0d3062eb008428c6cc"
   license "BSD-2-Clause"
   head "https://github.com/webserver-llc/angie.git", branch: "master"
 
